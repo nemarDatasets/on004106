@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BCIT Advanced Guard Duty",
-  "description": "The Advanced Guard Duty dataset comprises EEG, eye-tracking, and behavioral data collected during a sustained vigilance task involving verification of replica identification cards. Participants performed a 50-minute guard duty task organized into ten 5-minute blocks with varying ID presentation rates (1-25 per minute) and verification criteria. The study was designed to measure cognitive workload and fatigue in realistic vigilance settings, with data collected from a 256-channel BioSemi EEG system synchronized with eye-tracking and driving simulator vehicle dynamics.",
-  "methods_description": "EEG was recorded using a BioSemi 256-channel system (plus 8 additional channels including 4 eye and 2 mastoid channels) at 1024 Hz sampling rate. Eye tracking was performed with a Sensomotoric Instruments REDEYE250 system. Participants completed a guard duty task involving serial presentation of replica ID cards paired with reference face images from the Multi-PIE database. The task consisted of ten 5-minute blocks with ID presentation rates varying stochastically between 1 and 25 per minute according to predefined profiles. Participants made forced-choice allow/deny decisions with a maximum response time of 20 seconds per trial.",
+  "description": "EEG dataset from the Advanced Guard Duty study, which measured sustained vigilance in a realistic setting. Participants verified replica ID badges against reference face images while the ID presentation rate and verification criteria varied across ten 5-minute blocks. Recordings include 256-channel BioSemi EEG with eye and mastoid channels, along with eye tracking and behavioral data on accuracy and processing time. The driving tasks that accompanied the guard duty task are not included.",
+  "methods_description": "Participants completed a driving simulator practice session and were then fitted for EEG (BioSemi 256+8 channels, 1024 Hz) and eye tracking (SMI REDEYE250). They performed ten 5-minute guard duty blocks, judging whether to allow or deny access for serially presented ID and reference-image pairs. Queue rates ranged from 1 to 25 IDs per minute, and 18% of IDs were invalid. Accuracy, processing times and fatigue and sleepiness questionnaires were the dependent measures.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -23,16 +23,19 @@
       "term": "vigilance"
     },
     {
-      "term": "fatigue"
-    },
-    {
-      "term": "cognitive workload"
+      "term": "guard duty"
     },
     {
       "term": "eye tracking"
     },
     {
+      "term": "fatigue"
+    },
+    {
       "term": "sustained attention"
+    },
+    {
+      "term": "decision making"
     }
   ],
   "related_identifiers": [
@@ -57,14 +60,14 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004106",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
       "identifier": "10.18112/openneuro.ds004106.v1.0.0",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on004106",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -78,7 +81,7 @@
     "eeg"
   ],
   "sizes": [
-    "72.6 GB (49 files)"
+    "67.60 GB (49 files)"
   ],
   "formats": [
     ".ipynb",
